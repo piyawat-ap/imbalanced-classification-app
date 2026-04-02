@@ -1,3 +1,4 @@
+
 import streamlit as st
 import joblib
 import numpy as np
@@ -30,7 +31,8 @@ st.sidebar.markdown("Adjust the sliders to set feature values:")
 # Create input sliders
 input_values = []
 for feat in feature_names:
-    val = st.sidebar.slider(feat, min_value=-5.0, max_value=5.0, value=0.0, step=0.1)
+    # val = st.sidebar.slider(feat, min_value=-5.0, max_value=5.0, value=0.0, step=0.1)
+    val = st.sidebar.slider(feat, min_value=0.0, max_value=1.0, value=0.5, step=0.01)
     input_values.append(val)
 
 # Predict button
